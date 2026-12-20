@@ -1,81 +1,107 @@
 # PQC Storytelling & Screen Media AI Skills
 
-A practical skill system for researching audiences and developing stories, animation, films, series, screenplays, action sequences, and related screen-media projects with AI assistance.
+A structured AI skill library for developing audiences, stories, animation, films, series, screenplays, action sequences, and complete screen-media projects.
 
-**Core principle:** understand the audience without exploiting them; create emotional impact without causing avoidable harm; use AI as a production assistant while humans remain accountable for creative, safety, rights, and release decisions.
+**Principle:** understand the audience without exploiting them; create emotional impact without avoidable harm; use AI as a production assistant while humans remain accountable for creative, safety, rights, and release decisions.
 
-## Why this is a separate discipline
+## Keep this separate from eBooks
 
-The eBook skills repository focuses on books and publishing. This package focuses on screen and time-based media, where story, image, sound, editing, performance, pacing, age suitability, and production security interact. Keep this as a separate repository when possible.
-
-## What the system must understand
-
-- **Who is watching:** age and developmental stage, viewing context, language, accessibility needs, interests, expectations, and genre familiarity.
-- **What matters to them:** hopes, fears, aspirations, humour, values, dislikes, boundaries, and reasons to continue or stop watching.
-- **Where they come from:** region, culture, religion, social environment, history, and local context, without treating any group as uniform.
-- **How the story feels:** curiosity, anticipation, tension, surprise, excitement, fear, grief, relief, joy, empathy, and reflection.
-- **What could go wrong:** age-inappropriate material, harmful stereotypes, distressing portrayals, privacy violations, unsafe imitation, rights violations, security leaks, or misleading AI-generated media.
-
-Audience insight must be based on research, not guesses about a person's sensitive identity. Use voluntary, aggregated research wherever possible. Do not infer religion, health, political beliefs, sexuality, or trauma history to target emotional pressure.
-
-## Learning and production path
-
-| Stage | Folder | Result |
-|---|---|---|
-| 01 | 01-audience-intelligence | Evidence-based audience profile and viewing context |
-| 02 | 02-age-and-content-fit | Intended age group, content boundaries, and rating review |
-| 03 | 03-emotional-design | Ethical emotional arc, tension curve, and release |
-| 04 | 04-culture-and-representation | Context-aware representation and sensitivity review |
-| 05 | 05-content-safety | Sensitive-content plan and harm-prevention decisions |
-| 06 | 06-story-development | Premise, genre, theme, stakes, and narrative structure |
-| 07 | 07-character-and-world | Character, world, relationship, and continuity bibles |
-| 08 | 08-screenwriting | Screenplay, scenes, dialogue, and revisions |
-| 09 | 09-animation-and-visual-storytelling | Visual language, storyboard, animatic, and timing |
-| 10 | 10-action-and-stunt-design | Legible, responsible action and stunt planning |
-| 11 | 11-audience-testing | Research, screening, feedback, and iteration |
-| 12 | 12-test-cases-and-quality-gates | Repeatable checks from plan through final release |
-| 13 | 13-production-security-and-rights | Privacy, security, consent, provenance, and rights |
+The eBook repository is book-focused. This package addresses time-based media: story, image, sound, performance, editing, animation, action, age suitability, cultural context, production security, and release QA. It is designed to be moved into its own repository.
 
 ## Start here
 
-1. Complete the project brief: templates/project-brief.md.
-2. Build an evidence-based audience profile: templates/audience-profile.md.
-3. Decide the age group and likely classification route before drafting mature scenes.
-4. Map emotional intensity and recovery: templates/emotional-arc-map.md.
-5. Review culture, religion, setting, and sensitive topics before locking the script.
-6. Run test cases at every milestone, not only at the end.
+1. Read the [master orchestration skill](SKILL.md).
+2. Complete the [project brief](templates/project-brief.md).
+3. Research the audience with the [audience intelligence skill](skills/01-audience-intelligence/SKILL.md) and [audience profile](templates/audience-profile.md).
+4. Review [life-stage audience planning](docs/life-stage-audience-planning.md), including children, teens, adults, and older adults.
+5. Set age/content expectations using the [age and content skill](skills/02-age-and-content-fit/SKILL.md).
+6. Plan the emotional arc with the [emotional design skill](skills/03-emotional-design-and-suspense/SKILL.md) and [emotional arc map](templates/emotional-arc-map.md).
+7. Build the story, characters, script, animation, and action using the skill index.
+8. Create test cases at plan stage and execute them at every milestone with the [test-case skill](skills/12-test-cases-and-quality-gates/SKILL.md).
 
-## Required project outputs
+## Skill index
 
-Every project should maintain:
-- Project brief and audience profile.
-- Genre promise, story premise, synopsis, and beat sheet.
-- Character/world bible and continuity log.
-- Script versions with change history.
-- Age/content assessment and sensitivity review.
-- Rights, consent, and production-security register.
-- Test-case suite with evidence and sign-offs.
-- Final release checklist and known limitations.
+See the full [skill index](skills/README.md).
 
-## Non-negotiable principles
+| # | Skill area | Purpose |
+|---|---|---|
+| 01 | Audience intelligence | Age/life-stage context, motivations, likes/dislikes, viewing habits, preferences, and boundaries |
+| 02 | Age and content fit | Developmental suitability and territory-specific classification planning |
+| 03 | Emotional design and suspense | Curiosity, tension, adrenaline spikes, surprise, recovery, and payoff |
+| 04 | Culture, religion, and representation | Context, lived experience, setting, accuracy, and sensitivity |
+| 05 | Content safety | Sensitive topics, harmful portrayals, and imitation risk |
+| 06 | Story architecture | Premise, genre promise, stakes, beat sheet, and narrative structure |
+| 07 | Character and world bible | Character arcs, world rules, relationships, and continuity |
+| 08 | Screenwriting and dialogue | Scenes, action lines, dialogue, subtext, and revisions |
+| 09 | Animation and visual storytelling | Visual direction, storyboards, animatics, continuity, and accessibility |
+| 10 | Action and stunt design | Dramatic action, safe specialist handoffs, and consequences |
+| 11 | Audience testing | Voluntary screening, feedback, and revision |
+| 12 | Test cases and quality gates | Plan checks, milestone testing, evidence, defects, and release gates |
+| 13 | Production security and rights | Privacy, vendor review, access control, consent, provenance, and rights |
 
-- Do not equate demographic labels with personality, beliefs, intelligence, morality, or taste.
-- Do not treat a religion, nationality, caste, race, language group, or culture as a single opinion.
-- Do not use fear, shame, prejudice, or a vulnerable audience's personal data as covert engagement levers.
-- Do not glorify abuse, self-harm, criminal methods, or dangerous imitation. Depiction and endorsement are different; context matters.
-- Do not generate identifiable real-person likenesses or cloned voices without documented authority and consent.
-- Do not upload confidential scripts, personal data, credentials, or unreleased assets to an AI service without an approved data-handling decision.
-- AI output is a draft. Human creative and safety review is mandatory.
-- Ratings, laws, platform policies, and AI-service terms vary by territory and change. Verify them for each release.
+## What the audience model captures
+
+For each useful audience segment, research:
+- Age/life-stage and legal context, without assuming age determines taste.
+- Viewing context, platform, language, and accessibility needs.
+- Genre expectations, interests, motivations, hopes, and aspirations.
+- Likes, dislikes, preferred tone, humour, pace, character types, and storytelling patterns.
+- Cultural, religious, social, historical, and environmental context relevant to the story.
+- Content boundaries and sensitive themes voluntarily identified by participants.
+- Emotional experience: curiosity, anticipation, suspense, fear, excitement, empathy, relief, humour, and reflection.
+
+Research must distinguish evidence from assumptions. Do not infer sensitive attributes or build individual vulnerability profiles to target fear, shame, outrage, or engagement.
+
+## Emotional design: peaks and valleys
+
+The framework explicitly maps emotional intensity over time. It supports tension, surprise, suspense, and adrenaline spikes—but requires story purpose, proportionate consequence, and recovery. Constant escalation is not a quality target. Do not exploit children, trauma, grief, addiction, or private vulnerabilities to keep people watching.
+
+## Project templates
+
+- [Project brief](templates/project-brief.md)
+- [Audience profile](templates/audience-profile.md)
+- [Emotional arc map](templates/emotional-arc-map.md)
+- [Sensitivity review](templates/sensitivity-review.md)
+- [Risk register](templates/risk-register.md)
+- [Test-case suite](templates/test-case-suite.md)
+- [Content-rating assessment](templates/content-rating-assessment.md)
+- [Asset rights and consent register](templates/asset-rights-register.md)
+
+## Quality, safety, and security
+
+- Review age suitability and cumulative content impact.
+- Avoid stereotyping, dehumanisation, and collective blame.
+- Separate fictional action from real-world harmful instructions and stunt execution.
+- Protect scripts, research, participants, unreleased assets, credentials, and production accounts.
+- Obtain documented authority and consent for identifiable likeness, voice, and performance.
+- Track rights and provenance for music, footage, fonts, images, performances, and generated assets.
+- Use data minimisation, consent/notice, retention limits, and stronger safeguards for children.
+- Keep qualified humans responsible for legal, privacy, cultural, classification, child-safety, and stunt decisions.
+
+## Testing is mandatory
+
+Create tests when the project plan is drafted—not only after the film is complete. Run the relevant suite after the premise, outline, script, storyboard, animatic, rough cut, final master, localization, and release package. See:
+- [Test-case design skill](skills/12-test-cases-and-quality-gates/SKILL.md)
+- [Test-case catalog](docs/test-case-catalog.md)
+- [Example test suite](examples/test-case-examples.md)
+- [Test and release gates](docs/test-and-release-gates.md)
+
+Every test must have a reproducible procedure, observable expected result, evidence, status, severity, owner, reviewer, and retest result. No unresolved blocker may pass the release gate.
+
+## Official references
+
+See [official references and maintenance](docs/official-references.md). It includes current starting points for CBFC, India DPDP Rules, BBFC, and FTC COPPA. Verify live requirements for each territory and release.
 
 ## Repository map
 
-- docs/: standards and working methods.
+- SKILL.md: master AI/production orchestration.
+- skills/: 13 specialist skills.
+- docs/: operating guidance, standards, and source references.
 - templates/: reusable project records.
-- skills/: executable step-by-step skill instructions.
-- examples/: fictional examples and test fixtures.
-- references/: official policy and classification links with review dates.
+- examples/: fictional test fixtures.
+- CONTRIBUTING.md: quality and contribution rules.
+- ROADMAP.md: planned releases.
 
-## Scope note
+## Scope
 
-This is a production framework, not legal advice, clinical advice, a substitute for a certified classification decision, or a guarantee of audience response. Escalate legal, child-safety, medical, trauma, religious, and high-risk stunt questions to qualified human reviewers.
+This repository is a production framework, not legal, clinical, or classification advice. It cannot guarantee audience reaction, legal compliance, platform acceptance, or commercial success. Escalate specialist decisions to qualified humans.
