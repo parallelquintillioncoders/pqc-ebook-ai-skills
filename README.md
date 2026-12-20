@@ -26,7 +26,7 @@ Follow the numbered stages in order. A beginner should not start by generating c
 | Stage | Folder | Outcome |
 |---|---|---|
 | 01 | `01-foundation/` | Understand books, eBooks, readers, formats, and basic workflows |
-| 02 | `02-research-and-planning/` | Validate a topic and prepare a defensible book plan |
+| 02 | `02-research-and-planning/` | Research readers, competitors, evidence, positioning, and book architecture |
 | 03 | `03-writing-and-storytelling/` | Build outlines and draft a coherent manuscript |
 | 04 | `04-editing-and-quality/` | Improve structure, language, evidence, and consistency |
 | 05 | `05-illustration-and-design/` | Create original, consistent visual assets and layouts |
@@ -81,6 +81,17 @@ Each skill is a self-contained instruction package. Read its `SKILL.md` first. S
 6. Run the stated quality checks.
 7. Get human approval for factual, editorial, rights, and publishing decisions.
 
+## Research and planning
+
+The second stage is now available: [Research and planning](skills/02-research-and-planning/README.md). It includes reader research, competitor analysis, source discovery, evidence management, positioning, book architecture, TOC design, and a writing handoff.
+
+Reusable resources:
+- [Source register](templates/source-register/source-register.md)
+- [Competitor analysis](templates/competitor-analysis/competitor-analysis.md)
+- [Claim register](templates/claim-register/claim-register.md)
+- [Writing handoff](templates/writing-handoff/writing-handoff.md)
+- [Research method](docs/research-method.md)
+
 ## Beginner starting point
 
 Start here:
@@ -109,7 +120,7 @@ This repository provides educational workflows and reusable AI instructions. It 
 
 ## Status
 
-**Foundation release:** initial beginner module. More skills will be added in progressive, tested batches.
+**Current release:** beginner foundation and research/planning modules. More skills will be added in progressive, reviewed batches.
 
 ## Contributing
 
