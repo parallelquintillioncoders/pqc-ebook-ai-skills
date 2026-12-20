@@ -12,6 +12,20 @@ This roadmap describes intended coverage, not a claim that every skill already e
 
 ## Release 2 — Research and architecture
 
+**Implemented in the repository:**
+- Reader research
+- Market and comparable-title analysis
+- Source discovery
+- Evidence and citation management
+- Book positioning
+- Book architecture
+- Table of contents design
+- Research synthesis and writing handoff
+
+Supporting templates: source register, competitor analysis, claim register, and writing handoff.
+
+
+
 - Audience and reader research
 - Market and comparable-title analysis
 - Source discovery and evidence logs
