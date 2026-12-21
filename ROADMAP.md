@@ -35,12 +35,17 @@ Supporting templates: source register, competitor analysis, claim register, and 
 
 ## Release 3 — Writing
 
-- General nonfiction workflow
-- Fiction and story structure
+**Implemented in the repository:**
+- Book concept validation, reader promise, title and book architecture
+- Story and plot development for fiction and story-led nonfiction
+- Evidence-led nonfiction writing
+- Chapter drafting
+- Author voice, style guide and continuity controls
+
+**Future additions:**
 - Children's and picture books
 - Educational and workbook content
 - Technical books and tutorials
-- Voice, style guide, continuity, and chapter drafting
 
 ## Release 4 — Editorial quality
 
