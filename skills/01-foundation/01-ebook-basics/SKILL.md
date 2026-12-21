@@ -1,3 +1,9 @@
+---
+name: 01-ebook-basics
+description: >-
+  Teach beginners core eBook concepts, vocabulary, components, and the end-to-end digital book lifecycle. Use when someone is new to eBook creation or needs orientation before choosing formats, tools, or a production workflow.
+---
+
 # Skill: eBook basics
 
 ## Purpose

@@ -1,3 +1,9 @@
+---
+name: 06-book-architecture
+description: >-
+  Design a coherent book structure with a central spine, parts, chapter purposes, reader progression, and evidence mapping. Use after research and positioning, before detailed table-of-contents design or drafting.
+---
+
 # Skill: Book architecture
 
 ## Purpose

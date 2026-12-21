@@ -1,3 +1,9 @@
+---
+name: 07-table-of-contents-design
+description: >-
+  Create and review a clear, accurate, reader-friendly table of contents aligned with the approved book architecture. Use when turning the book structure into part, chapter, and navigation headings.
+---
+
 # Skill: Table of contents design
 
 ## Purpose

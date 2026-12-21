@@ -1,3 +1,9 @@
+---
+name: 01-reader-research
+description: >-
+  Plan and synthesise ethical, evidence-aware research into readers' goals, questions, knowledge, barriers, and reading contexts. Use when a book idea needs a better-supported understanding of its intended audience.
+---
+
 # Skill: Reader research
 
 ## Purpose

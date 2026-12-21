@@ -1,3 +1,9 @@
+---
+name: 08-research-synthesis
+description: >-
+  Synthesise reader research, competitor findings, source evidence, positioning, and book architecture into a traceable writing handoff. Use when research and planning must be consolidated before manuscript drafting.
+---
+
 # Skill: Research synthesis and writing handoff
 
 ## Purpose

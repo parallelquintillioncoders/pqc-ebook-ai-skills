@@ -1,3 +1,9 @@
+---
+name: 03-reader-and-purpose
+description: >-
+  Define a book's primary reader, reader need, purpose, scope, and realistic reader promise. Use when shaping an early book idea before outlining or drafting.
+---
+
 # Skill: Choose a reader and book purpose
 
 ## Purpose

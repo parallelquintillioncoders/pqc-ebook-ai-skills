@@ -1,3 +1,9 @@
+---
+name: 02-ebook-formats
+description: >-
+  Explain and compare reflowable EPUB, PDF, fixed-layout eBooks, and platform-specific delivery workflows. Use before choosing an output format, production tool, layout approach, or export strategy.
+---
+
 # Skill: Understand eBook formats
 
 ## Purpose

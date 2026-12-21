@@ -1,3 +1,9 @@
+---
+name: 02-market-and-competitor-analysis
+description: >-
+  Analyse comparable books, substitute resources, reader feedback, market positioning, and observable opportunities without inventing sales data. Use when assessing differentiation and the competitive context for a proposed book.
+---
+
 # Skill: Market and competitor analysis
 
 ## Purpose

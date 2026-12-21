@@ -1,3 +1,9 @@
+---
+name: 05-book-positioning
+description: >-
+  Turn reader and market research into a clear, credible statement of a book's audience, promise, category, scope, and differentiation. Use before finalising the book brief, metadata, or marketing message.
+---
+
 # Skill: Book positioning
 
 ## Purpose

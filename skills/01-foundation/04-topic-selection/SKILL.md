@@ -1,3 +1,9 @@
+---
+name: 04-topic-selection
+description: >-
+  Generate, compare, and validate eBook topic ideas using reader relevance, evidence, author fit, and feasibility. Use after forming a reader hypothesis and before committing to a full outline or manuscript.
+---
+
 # Skill: Choose and validate an eBook topic
 
 ## Purpose

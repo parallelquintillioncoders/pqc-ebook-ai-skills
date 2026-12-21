@@ -1,3 +1,9 @@
+---
+name: 03-source-discovery
+description: >-
+  Find, inspect, evaluate, and prioritise credible sources for factual claims and explanations in a manuscript. Use when a book contains material that needs reliable research, verification, or expert evidence.
+---
+
 # Skill: Source discovery
 
 ## Purpose
