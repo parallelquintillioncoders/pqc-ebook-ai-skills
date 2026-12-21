@@ -32,7 +32,7 @@ Verify the installed skills with:
 npx skills list
 ```
 
-**Current availability:** this repository currently contains 12 installable skill instructions across Foundation and Research & Planning. Other lifecycle stages in the roadmap are not yet published as installable skills. See [INSTALL.md](INSTALL.md) for details.
+**Current availability:** Foundation, Research & Planning, and Writing & Storytelling skills are installable. See [INSTALL.md](INSTALL.md) for the current inventory.
 
 ## What this repository covers
 
@@ -122,6 +122,21 @@ Reusable resources:
 - [Writing handoff](templates/writing-handoff/writing-handoff.md)
 - [Research method](docs/research-method.md)
 
+## Writing and storytelling
+
+Stage 03 is now available: [Writing and Storytelling](skills/03-writing-and-storytelling/README.md). It combines book architecture and narrative craft through five installable skills:
+
+- Book concept, big-idea validation and manuscript architecture.
+- Story and plot development for fiction and story-led nonfiction.
+- Evidence-led nonfiction book writing.
+- Chapter drafting for fiction and nonfiction.
+- Author voice, manuscript continuity and consistency.
+
+Reusable writing resources:
+- [Book blueprint](skills/03-writing-and-storytelling/templates/book-blueprint.md)
+- [Chapter contract](skills/03-writing-and-storytelling/templates/chapter-contract.md)
+- [Story bible](skills/03-writing-and-storytelling/templates/story-bible.md)
+
 ## Beginner starting point
 
 Start here:
@@ -150,7 +165,7 @@ This repository provides educational workflows and reusable AI instructions. It 
 
 ## Status
 
-**Current release:** beginner foundation and research/planning modules. More skills will be added in progressive, reviewed batches.
+**Current release:** Foundation, Research & Planning, and Writing & Storytelling. Remaining lifecycle stages will be added in progressive, reviewed batches.
 
 ## Contributing
 
