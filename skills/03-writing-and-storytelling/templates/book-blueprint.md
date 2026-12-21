@@ -2,56 +2,84 @@
 
 ## Project
 - Working title:
-- Genre:
+- Genre / subgenre:
 - Intended reader:
 - Author:
 - Version/date:
 
-## Big idea
-- One-sentence idea:
+## Big Idea validation
+- One-sentence Big Idea:
+- Why it stays interesting when explained:
 - Why it deserves a book:
+- Distinctive insight / dramatic engine:
+- Can it sustain distinct chapters?:
 - Validation verdict:
-- Shorter-format alternative, if needed:
+- If too small, shorter-format alternative:
 
-## Reader promise
+## Reader-first promise
 - Reader's current situation:
-- Main need/question:
-- Outcome by the end:
+- Main pain points / questions:
+- Desired change by the end:
+- What the book promises:
+- What the book does not promise:
 - Scope exclusions:
 
 ## Positioning
-- Title options:
-- Subtitle options:
+- Clear main-title options:
+- Benefit-led subtitle options:
 - Recommended title/subtitle:
-- Distinctive perspective:
-- Comparable titles and differences:
+- Clarity / specificity / genre / reader-benefit score:
+- Comparable titles and meaningful differences:
+- Reader feedback still needed:
 
-## Scope and production
+## Scope and production rhythm
 - Intended format:
-- Target word-count range:
-- Chapter/part count:
-- Schedule and milestones:
-- Writing target:
+- Target word-count range and rationale:
+- Chapter / part count:
+- Approximate words per chapter:
+- Writing environment / tools:
+- Protected writing sessions:
+- Daily or weekly target:
+- Milestones and firm deadline:
 - Revision buffer:
 
 ## Book architecture
 | Part/chapter | Reader/story question | Purpose | Key content/scenes | Evidence needed | Setup/payoff | Target words |
 |---|---|---|---|---|---|---|
 
+## Analytical five-unit / Crunch plan (where appropriate)
+1. Brief opening and central question:
+2. Balanced main context and perspectives:
+3. Further context, subsidiary arguments and evidence:
+4. Crunch: strongest insight, fair counterargument, reasons and supporting evidence:
+5. Conclusion that follows without introducing a new idea:
+
 ## Middle-book plan
-- Main development:
-- Strongest insight/revelation:
-- Obstacles or counterarguments:
-- Key payoffs:
+- What changes or deepens:
+- Strongest insight / revelation:
+- Escalating complications or counterarguments:
+- Setups to plant:
+- Payoffs to deliver:
+- Repetition / filler to avoid:
 
 ## Ending plan
-- Central promise/question:
-- Earned payoff:
+- Central promise / dramatic question to resolve:
+- Candidate endings:
+- Most emotionally resonant honest payoff:
+- Why it is earned:
 - New ideas to exclude:
 
-## Risks and open decisions
-- Research gaps:
+## Research and story integrity
+- Essential sources / claim gaps:
+- Strongest quotations or examples selected:
+- Author-provided stories needed:
+- Hypothetical examples to label:
+- Permissions / consent:
+- Facts that require verification:
+
+## Risks and decisions
 - Author input:
-- Rights/consent questions:
 - Scope risks:
+- Schedule risks:
+- Open decisions:
 - Approval status:
