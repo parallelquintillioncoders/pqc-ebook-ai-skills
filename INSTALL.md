@@ -37,12 +37,13 @@ npx skills list
 
 ## Current skill inventory
 
-There are currently 12 `SKILL.md` files available for installation:
+There are currently 17 `SKILL.md` files available for installation:
 
 - Foundation: eBook basics, formats, reader and purpose, topic selection.
 - Research & Planning: reader research, market and competitor analysis, source discovery, evidence and citation management, book positioning, book architecture, table-of-contents design, research synthesis.
+- Writing & Storytelling: book concept and architecture, story and plot development, nonfiction book writing, chapter drafting, voice and continuity.
 
-The other lifecycle stages described in the README are planned or in progress and are not yet installable skill packages.
+Other lifecycle stages described in the README are planned or in progress and are not yet installable skill packages.
 
 ## References
 
