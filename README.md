@@ -4,6 +4,36 @@ A structured, beginner-to-expert skill library for creating, editing, designing,
 
 > **Core principle:** AI accelerates the work; the author remains accountable for originality, accuracy, rights, quality, and the reader's experience.
 
+## Install with one command
+
+Requires **Node.js 22.20 or later** and the [Skills CLI](https://github.com/vercel-labs/skills).
+
+Run this in your project directory to install all currently available eBook skills for your supported AI coding agents:
+
+```bash
+npx skills add parallelquintillioncoders/pqc-ebook-ai-skills --all
+```
+
+To install the skills globally across projects:
+
+```bash
+npx skills add parallelquintillioncoders/pqc-ebook-ai-skills --all --global
+```
+
+To preview the available skills before installing:
+
+```bash
+npx skills add parallelquintillioncoders/pqc-ebook-ai-skills --all --list
+```
+
+Verify the installed skills with:
+
+```bash
+npx skills list
+```
+
+**Current availability:** this repository currently contains 12 installable skill instructions across Foundation and Research & Planning. Other lifecycle stages in the roadmap are not yet published as installable skills. See [INSTALL.md](INSTALL.md) for details.
+
 ## What this repository covers
 
 The complete eBook lifecycle:
