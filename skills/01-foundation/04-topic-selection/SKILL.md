@@ -1,5 +1,5 @@
 ---
-name: 04-topic-selection
+name: topic-selection
 description: >-
   Generate, compare, and validate eBook topic ideas using reader relevance, evidence, author fit, and feasibility. Use after forming a reader hypothesis and before committing to a full outline or manuscript.
 ---
@@ -18,7 +18,7 @@ Use after defining a potential reader and before committing to a full outline or
 
 - A rough topic idea
 - A primary reader hypothesis
-- The [topic validation worksheet](../../../../templates/topic-validation/topic-validation.md)
+- The [topic validation worksheet](templates/topic-validation.md)
 
 ## Important distinction
 
@@ -121,4 +121,4 @@ The author makes the go/no-go decision. A researcher or domain expert should rev
 
 ## Next skill
 
-Complete the [book brief template](../../../../templates/book-brief/book-brief.md), then continue into research and planning.
+Complete the [book brief template](../03-reader-and-purpose/templates/book-brief.md), then continue into research and planning.
