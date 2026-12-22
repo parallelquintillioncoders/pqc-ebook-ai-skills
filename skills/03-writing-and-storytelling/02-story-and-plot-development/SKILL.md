@@ -1,6 +1,7 @@
 ---
 name: story-and-plot-development
-description: Build clear, high-stakes and emotionally resonant fiction or story-led nonfiction with compelling openings, escalating conflict, page-level tension, a strong middle and an earned ending.
+description: >-
+  Develop fiction or story-led nonfiction through character, stakes, escalating conflict, scene design and earned endings. Use when planning or diagnosing a story's plot and emotional arc; do not use for evidence-only nonfiction chapters or proofreading.
 ---
 
 # Story and Plot Development
