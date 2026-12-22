@@ -1,5 +1,5 @@
 ---
-name: 02-ebook-formats
+name: ebook-formats
 description: >-
   Explain and compare reflowable EPUB, PDF, fixed-layout eBooks, and platform-specific delivery workflows. Use before choosing an output format, production tool, layout approach, or export strategy.
 ---
@@ -16,7 +16,7 @@ Use before choosing production software, commissioning layout, or exporting publ
 
 ## Prerequisites
 
-Complete [eBook basics](../01-ebook-basics/SKILL.md), or understand the terms manuscript, reader, and layout.
+Prerequisite: complete the `ebook-basics` skill first, or understand the terms manuscript, reader, and layout.
 
 ## Key concepts
 
@@ -87,4 +87,4 @@ The author approves the target platforms and reading experience. A production sp
 
 ## Next skill
 
-Continue to [Choose a reader and book purpose](../03-reader-and-purpose/SKILL.md).
+Next: use the `reader-and-purpose` skill.
