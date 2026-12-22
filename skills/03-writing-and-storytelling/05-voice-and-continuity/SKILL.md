@@ -12,6 +12,9 @@ Protect the manuscript's identity and internal logic, then edit aggressively so 
 Starting a manuscript, collaborating with AI or other writers, reviewing continuity across chapters, or performing a manuscript self-edit before external editing. Do not imitate a living author's distinctive style or silently rewrite the author's viewpoint.
 
 ## Inputs
+
+Use the approved story bible, style guide and continuity ledger as the source of truth.
+
 Manuscript/chapter drafts, author-approved voice samples, blueprint, genre conventions, story bible, timeline, research register, glossary and established factual notes.
 
 ## Workflow
