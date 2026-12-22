@@ -121,4 +121,4 @@ The author makes the go/no-go decision. A researcher or domain expert should rev
 
 ## Next skill
 
-Complete the [book brief template](../03-reader-and-purpose/templates/book-brief.md), then continue into research and planning.
+Complete the included [book brief template](templates/book-brief.md), then use the `reader-research` skill in Stage 02.
