@@ -1,6 +1,7 @@
 ---
 name: nonfiction-book-writing
-description: Write reader-first nonfiction books with clear arguments, balanced context, a substantive Crunch, selective verified research, human stories and compelling setup-and-payoff momentum.
+description: >-
+  Write reader-first nonfiction chapters with clear arguments, balanced context, verified research and compelling setup-and-payoff momentum. Use when turning an approved nonfiction blueprint and research into connected, evidence-led book prose; do not use for fiction scene drafting or unsupported high-stakes advice.
 ---
 
 # Nonfiction Book Writing
