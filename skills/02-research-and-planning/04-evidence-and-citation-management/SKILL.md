@@ -1,5 +1,5 @@
 ---
-name: 04-evidence-and-citation-management
+name: evidence-and-citation-management
 description: >-
   Trace manuscript claims to source evidence, manage claim and source registers, assess support, and audit citations. Use while researching, drafting, editing, or fact-checking any evidence-based book.
 ---
@@ -7,6 +7,10 @@ description: >-
 # Skill: Evidence and citation management
 
 ## Purpose
+
+## Use when
+
+Use whenever a manuscript includes factual claims, statistics, quotations, research findings or references that must be traceable. Do not use citation formatting as a substitute for checking whether a source actually supports a claim.
 Create a reliable chain from a manuscript claim to the source that supports it.
 
 ## Core distinction
