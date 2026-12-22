@@ -7,6 +7,8 @@ description: >-
 # Skill: Research synthesis and writing handoff
 
 ## Purpose
+
+Use [`templates/writing-handoff.md`](templates/writing-handoff.md) when consolidating approved reader, market, source, claim and architecture decisions into the packet passed to drafting.
 Combine reader research, market observations, source evidence, positioning, and architecture into a practical handoff for manuscript development.
 
 ## Inputs
