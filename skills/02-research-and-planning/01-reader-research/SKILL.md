@@ -7,6 +7,8 @@ description: >-
 # Skill: Reader research
 
 ## Purpose
+
+Use [`templates/reader-persona.md`](templates/reader-persona.md) when recording the primary reader, reader segments, needs and constraints; consult [`references/research-method.md`](references/research-method.md) before choosing interviews, surveys or public-review analysis.
 Build an evidence-aware picture of the intended readers so the book solves a real need or delivers the intended reading experience.
 
 ## Use when
