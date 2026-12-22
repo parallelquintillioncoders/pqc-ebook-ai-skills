@@ -7,6 +7,8 @@ description: >-
 # Skill: Source discovery
 
 ## Purpose
+
+Use [`templates/source-register.md`](templates/source-register.md) when capturing source identity, publication details, access dates, locators, credibility notes and intended use.
 Find and prioritise sources that can support the book's factual claims, explanations, examples, and further reading.
 
 ## Use when
