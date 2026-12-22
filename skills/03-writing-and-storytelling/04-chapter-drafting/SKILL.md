@@ -1,6 +1,7 @@
 ---
 name: chapter-drafting
-description: Draft reader-first fiction or nonfiction chapters in focused sections, using strong openings, page-level momentum, a purposeful middle, an earned ending and strict AI draft controls.
+description: >-
+  Draft or rewrite one approved fiction or nonfiction chapter in focused sections with reader momentum and clear quality controls. Use when the blueprint and chapter outline are approved; do not use to invent missing research or skip manuscript editing.
 ---
 
 # Chapter Drafting
