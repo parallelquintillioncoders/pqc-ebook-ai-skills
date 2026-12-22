@@ -60,4 +60,4 @@ A competitor landscape with:
 The author decides whether the proposed differentiation is useful and credible. Commercial decisions should be based on multiple sources and realistic uncertainty.
 
 ## Next
-Proceed to [Source discovery](../03-source-discovery/SKILL.md).
+Proceed to the `source-discovery` skill.
