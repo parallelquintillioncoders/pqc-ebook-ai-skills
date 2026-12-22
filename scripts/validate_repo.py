@@ -51,6 +51,21 @@ for skill_file in sorted(SKILLS_ROOT.rglob("SKILL.md")):
     if not re.search(r"^description:\s*\S+", frontmatter, re.M):
         errors.append(f"{skill_file.relative_to(ROOT)}: missing description")
 
+# The book brief is intentionally bundled with both skills that need it.
+# Keep the copies identical so either skill remains independently installable.
+book_brief_copies = [
+    SKILLS_ROOT / "01-foundation/03-reader-and-purpose/templates/book-brief.md",
+    SKILLS_ROOT / "01-foundation/04-topic-selection/templates/book-brief.md",
+]
+if all(path.is_file() for path in book_brief_copies):
+    contents = [path.read_bytes() for path in book_brief_copies]
+    if contents[0] != contents[1]:
+        errors.append("The reader-and-purpose and topic-selection book-brief templates have drifted")
+else:
+    for path in book_brief_copies:
+        if not path.is_file():
+            errors.append(f"Missing required bundled book-brief template: {path.relative_to(ROOT)}")
+
 # Validate every relative Markdown link in the repository.
 for markdown_file in sorted(ROOT.rglob("*.md")):
     if any(part in {".git", ".venv", "node_modules"} for part in markdown_file.parts):
