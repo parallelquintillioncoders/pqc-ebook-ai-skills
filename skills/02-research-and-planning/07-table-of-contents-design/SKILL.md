@@ -55,4 +55,4 @@ A TOC with part/chapter hierarchy, one-sentence purpose for each chapter, and a 
 The author approves the final TOC before full drafting.
 
 ## Next
-Proceed to [Research synthesis](../08-research-synthesis/SKILL.md).
+Proceed to the `research-synthesis` skill.
