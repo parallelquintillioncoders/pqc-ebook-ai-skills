@@ -107,4 +107,4 @@ The author chooses the primary reader and approves the promise. Reader interview
 
 ## Next skill
 
-Continue to [Choose and validate a topic](../04-topic-selection/SKILL.md).
+Next: use the `topic-selection` skill.
