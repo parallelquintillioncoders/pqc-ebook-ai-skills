@@ -1,6 +1,7 @@
 ---
 name: voice-and-continuity
-description: Preserve an author's approved voice and run rigorous manuscript self-editing for clarity, tension, consistency, accuracy, repetition and reader impact.
+description: >-
+  Preserve an author's approved voice and review manuscript continuity, clarity, accuracy, repetition and reader impact. Use when reviewing drafts across chapters or maintaining a consistent style; do not imitate a living author or silently change the author's viewpoint.
 ---
 
 # Voice and Continuity
