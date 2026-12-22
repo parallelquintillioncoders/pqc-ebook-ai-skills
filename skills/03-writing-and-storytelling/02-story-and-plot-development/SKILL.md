@@ -14,6 +14,21 @@ Planning a novel, novella, short story, serial or story-led memoir/nonfiction; d
 ## Inputs
 Genre, audience, length, premise, central dramatic question, characters, setting, tone and content boundaries. For nonfiction, also require verified events, permissions, source material and clear fact/fiction boundaries.
 
+## Core reference
+
+Before selecting a technique, consult [`references/storytelling-technique-selection-matrix.md`](../references/storytelling-technique-selection-matrix.md). It contains the technique catalogue, phase-by-phase matrix, genre combinations, draft-problem diagnostics, and setup/payoff tracking tools. Use it as a decision aid, not as a requirement to include every technique.
+
+## Technique-selection workflow
+
+1. Identify the story phase and the reader experience promised by the genre.
+2. Diagnose the exact narrative problem or opportunity.
+3. Select the smallest effective technique from the matrix.
+4. Explain why it fits this phase, character, point of view and audience.
+5. Record its placement, prerequisites, setup, expected payoff and risks in the story bible.
+6. Check chronology, character motivation, world rules, knowledge access and continuity.
+7. After drafting, evaluate whether the technique actually improved the reader experience; revise or remove it if it did not.
+8. Never force a technique or structure merely because it appears in the reference.
+
 ## Workflow
 
 ### 1. Make the plot crystal clear
@@ -46,6 +61,8 @@ Develop possible endings and choose the most emotionally powerful option that re
 Distinguish documented fact, memory, interpretation and reconstruction. Do not invent dialogue, scenes, motives or composite characters and present them as fact. Explain deliberate chronology changes. Verify names, dates, events and quotations. Obtain consent or review where appropriate.
 
 ## Output
+
+In addition to the story bible and plot map, include a technique-selection record for each major craft decision: problem/opportunity, selected method, phase/placement, intended reader effect, setup, payoff, risks, alternatives and validation result. Maintain setup/payoff, knowledge and timeline ledgers where the story complexity requires them.
 Create a story bible and plot map containing premise, dramatic question, character profiles/arcs, setting/world rules, stakes map, causal plot beats, opening strategy, scene list, page/section tension notes, setup/payoff ledger, timeline, point-of-view rules, ending options and fact/fiction boundary notes.
 
 ## Quality gate
@@ -59,6 +76,8 @@ Create a story bible and plot map containing premise, dramatic question, charact
 - [ ] Middle develops rather than pads.
 - [ ] Ending is emotionally satisfying and earned.
 - [ ] Nonfiction remains truthful and transparent.
+- [ ] Technique choices are justified by a defined narrative need, not added mechanically.
+- [ ] Major setups, reveals, unanswered questions and payoffs are tracked.
 
 ## Failure recovery
 Unclear plot: reduce it to a one-sentence situation and central question. Passive protagonist: make them choose and cause consequences. Low stakes: identify what they stand to lose. Random twists: plant causal clues. Repetitive middle: remove duplicate obstacles and change strategy or understanding. Flat nonfiction: strengthen the reader question and setup/payoff, not fabricated drama. Unearned ending: seed the resolution earlier.
