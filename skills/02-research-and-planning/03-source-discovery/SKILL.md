@@ -60,4 +60,4 @@ A source discovery log with research questions, source records, credibility note
 For medical, legal, financial, safety, and other high-impact subjects, require qualified subject-matter review. This skill does not replace professional advice.
 
 ## Next
-Proceed to [Evidence and citation management](../04-evidence-and-citation-management/SKILL.md).
+Proceed to the `evidence-and-citation-management` skill.
