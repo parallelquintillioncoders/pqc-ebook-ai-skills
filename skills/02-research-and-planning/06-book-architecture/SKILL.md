@@ -7,6 +7,9 @@ description: >-
 # Skill: Book architecture
 
 ## Purpose
+
+**Choose this skill** when the reader, topic and research are already defined and you need a logical chapter sequence and information architecture. Use Stage 03's book-concept skill instead when you are still validating the big idea, reader promise, title, scope or overall manuscript direction.
+
 Design a coherent book structure before drafting. The architecture should guide the reader from their starting point to the intended outcome or story experience.
 
 ## Inputs
