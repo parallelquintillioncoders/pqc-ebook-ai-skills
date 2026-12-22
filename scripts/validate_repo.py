@@ -11,9 +11,9 @@ skill_dirs = []
 
 def markdown_links(markdown: str):
     """Yield local Markdown link targets; images are intentionally excluded."""
-    for match in re.finditer(r"(?<!!)\\[[^\\]]+\\]\\(([^)]+)\\)", markdown):
+    for match in re.finditer(r"(?<!)\[[^\]]+\]\(([^)]+)\)", markdown):
         raw_target = match.group(1).strip()
-        # Ignore optional Markdown link titles after a quoted or angle-bracket URL.
+        # Ignore optional Markdown link titles after an angle-bracket URL.
         if raw_target.startswith("<") and ">" in raw_target:
             raw_target = raw_target[1:raw_target.index(">")]
         else:
@@ -31,24 +31,24 @@ for skill_file in sorted(SKILLS_ROOT.rglob("SKILL.md")):
     skill_dirs.append(skill_dir)
     markdown = skill_file.read_text(encoding="utf-8")
 
-    if not markdown.startswith("---\\n"):
+    if not markdown.startswith("---\n"):
         errors.append(f"{skill_file.relative_to(ROOT)}: missing YAML frontmatter")
         continue
 
     parts = markdown.split("---", 2)
     frontmatter = parts[1] if len(parts) > 2 else ""
-    name_match = re.search(r"^name:\\s*([^\\s#]+)", frontmatter, re.M)
+    name_match = re.search(r"^name:\s*([^\s#]+)", frontmatter, re.M)
     if not name_match:
         errors.append(f"{skill_file.relative_to(ROOT)}: missing name")
     else:
-        name = name_match.group(1).strip("'\\\\"")
-        if re.match(r"^\\d", name):
+        name = name_match.group(1).strip("'\"")
+        if re.match(r"^\d", name):
             errors.append(f"{skill_file.relative_to(ROOT)}: skill name must not start with a number: {name}")
         if name in skill_names:
             errors.append(f"{skill_file.relative_to(ROOT)}: duplicate skill name: {name}")
         skill_names.add(name)
 
-    if not re.search(r"^description:\\s*\\S+", frontmatter, re.M):
+    if not re.search(r"^description:\s*\S+", frontmatter, re.M):
         errors.append(f"{skill_file.relative_to(ROOT)}: missing description")
 
 # Validate every relative Markdown link in the repository.
@@ -81,7 +81,7 @@ for skill_dir in skill_dirs:
                 )
 
 if errors:
-    print("\\n".join(errors))
+    print("\n".join(errors))
     sys.exit(1)
 
 print(f"Repository validation passed ({len(skill_dirs)} skills checked).")
