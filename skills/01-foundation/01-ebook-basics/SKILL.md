@@ -110,4 +110,4 @@ The learner/author decides the book's purpose, audience, scope, and final direct
 
 ## Next skill
 
-Continue to [Understand eBook formats](../02-ebook-formats/SKILL.md).
+Next: use the `ebook-formats` skill.
