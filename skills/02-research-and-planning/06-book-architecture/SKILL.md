@@ -77,4 +77,4 @@ Ask whether the structure is understandable, complete, and appropriately sequenc
 The author approves the architecture. A subject expert or developmental editor should review complex or high-stakes material.
 
 ## Next
-Proceed to [Table of contents design](../07-table-of-contents-design/SKILL.md).
+Proceed to the `table-of-contents-design` skill.
