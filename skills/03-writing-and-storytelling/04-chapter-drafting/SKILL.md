@@ -12,6 +12,9 @@ Produce a complete chapter that performs one clear job in the book. Draft in man
 Drafting or rewriting a chapter from an approved blueprint. Do not use to bypass concept validation, invent missing research or perform final proofreading.
 
 ## Inputs
+
+Use the included [chapter contract](templates/chapter-contract.md) and [AI drafting brief](templates/ai-chapter-drafting-brief.md) when preparing a drafting session.
+
 Approved blueprint and chapter outline; summaries of adjacent chapters; story bible or style guide; verified research notes and source register; target reader; chapter purpose; approximate word count; author-provided stories or examples.
 
 ## Workflow
