@@ -12,6 +12,9 @@ Design a book that can sustain its promise from the first page to the ending. Co
 Starting or restructuring fiction or nonfiction, validating a premise, planning a table of contents, or diagnosing a manuscript that stalls. Do not use this skill for cover design, marketplace optimisation or final copy editing.
 
 ## Inputs
+
+Use the included [book blueprint template](templates/book-blueprint.md) to capture the approved plan.
+
 Book brief; target reader; reader pain points and desired transformation; genre; intended format; author's real experience and boundaries; research synthesis and claim/source registers where relevant; available writing time and deadline. Mark unknowns as `[NEEDS AUTHOR INPUT]`; do not fill them with invented facts.
 
 ## Operating principles
@@ -44,7 +47,7 @@ Generate 5–10 options. The main title should communicate the subject, premise 
 Score options for clarity, specificity, genre signal, reader relevance, memorability and truthfulness. Recommend one and explain the trade-off. Treat market response as unproven until tested with readers.
 
 ### 4. Set realistic scope and production rhythm
-Choose a word-count range based on genre, audience, depth and comparable books. Planning references from the source playbook include a short first-book target around 10,000 words and a standard nonfiction reference around 30,000 words; these are examples, not universal standards or quality guarantees. Define why the selected length is right for this book.
+Choose a word-count range based on genre, audience, depth and comparable books. Choose length from genre, reader expectations, depth and comparable books. Do not rely on fixed word-count rules. Define why the selected length is right for this book.
 
 Estimate parts, chapters, subchapters, words per chapter, research needs, author inputs, drafting time and revision buffer. Break the target into small daily or weekly units. Establish a distraction-reduced writing environment, reliable tools and a protected writing schedule. Set a firm but realistic deadline and adjust the daily target rather than abandoning the project when the first estimate proves too ambitious.
 
