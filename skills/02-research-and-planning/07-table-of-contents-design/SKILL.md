@@ -1,5 +1,5 @@
 ---
-name: 07-table-of-contents-design
+name: table-of-contents-design
 description: >-
   Create and review a clear, accurate, reader-friendly table of contents aligned with the approved book architecture. Use when turning the book structure into part, chapter, and navigation headings.
 ---
@@ -7,6 +7,10 @@ description: >-
 # Skill: Table of contents design
 
 ## Purpose
+
+## Use when
+
+Use after the book architecture is approved and needs reader-facing part and chapter headings. Do not use to resolve an unvalidated premise or replace the underlying chapter plan.
 Create a useful table of contents (TOC) that communicates the book's progression and helps readers navigate it.
 
 ## Workflow
