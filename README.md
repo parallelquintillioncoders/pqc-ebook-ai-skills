@@ -78,11 +78,6 @@ Follow the numbered stages in order. A beginner should not start by generating c
 │   ├── ebook-lifecycle.md
 │   ├── quality-gates.md
 │   └── responsible-ai-and-rights.md
-├── templates/
-│   ├── book-brief/
-│   ├── reader-persona/
-│   ├── topic-validation/
-│   └── chapter-outline/
 ├── skills/
 │   ├── 01-foundation/
 │   ├── 02-research-and-planning/
@@ -127,10 +122,10 @@ Stage 03 is now available: [Writing and Storytelling](skills/03-writing-and-stor
 - Chapter drafting for fiction and nonfiction.
 - Author voice, manuscript continuity and consistency.
 
-Reusable writing resources:
-- [Book blueprint](skills/03-writing-and-storytelling/templates/book-blueprint.md)
-- [Chapter contract](skills/03-writing-and-storytelling/templates/chapter-contract.md)
-- [Story bible](skills/03-writing-and-storytelling/templates/story-bible.md)
+Canonical writing templates (each stored inside its owning installable skill):
+- [Book blueprint](skills/03-writing-and-storytelling/01-book-concept-and-architecture/templates/book-blueprint.md)
+- [Chapter contract](skills/03-writing-and-storytelling/04-chapter-drafting/templates/chapter-contract.md)
+- [Story bible](skills/03-writing-and-storytelling/02-story-and-plot-development/templates/story-bible.md)
 
 ## Beginner starting point
 
@@ -140,7 +135,7 @@ Start here:
 - [Understand eBook formats](skills/01-foundation/02-ebook-formats/SKILL.md)
 - [Choose a reader and book purpose](skills/01-foundation/03-reader-and-purpose/SKILL.md)
 - [Choose and validate a topic](skills/01-foundation/04-topic-selection/SKILL.md)
-- [Create your first book brief](templates/book-brief/book-brief.md)
+- [Create your first book brief](skills/01-foundation/03-reader-and-purpose/templates/book-brief.md)
 
 ## Quality rules
 
