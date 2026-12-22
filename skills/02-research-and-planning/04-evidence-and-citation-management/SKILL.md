@@ -61,4 +61,4 @@ Claim ID | Manuscript location | Claim text | Source ID | Exact location | Suppo
 The author or editor signs off on important factual claims. A qualified expert reviews high-stakes material.
 
 ## Next
-Proceed to [Book positioning](../05-book-positioning/SKILL.md).
+Proceed to the `book-positioning` skill.
