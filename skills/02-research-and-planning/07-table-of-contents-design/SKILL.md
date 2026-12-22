@@ -8,6 +8,8 @@ description: >-
 
 ## Purpose
 
+Use [`templates/chapter-outline.md`](templates/chapter-outline.md) when turning the approved architecture into chapter-level purposes, questions, key content and transitions.
+
 ## Use when
 
 Use after the book architecture is approved and needs reader-facing part and chapter headings. Do not use to resolve an unvalidated premise or replace the underlying chapter plan.
