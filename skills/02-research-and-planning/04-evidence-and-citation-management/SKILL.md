@@ -8,6 +8,8 @@ description: >-
 
 ## Purpose
 
+Use [`templates/claim-register.md`](templates/claim-register.md) to track claim-level evidence and [`references/quality-gates.md`](references/quality-gates.md) when reviewing whether factual, editorial and rights checks are ready to pass.
+
 ## Use when
 
 Use whenever a manuscript includes factual claims, statistics, quotations, research findings or references that must be traceable. Do not use citation formatting as a substitute for checking whether a source actually supports a claim.
