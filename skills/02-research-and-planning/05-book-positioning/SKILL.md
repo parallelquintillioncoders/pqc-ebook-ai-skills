@@ -60,4 +60,4 @@ Do not fill the template with unsupported claims such as “the best,” “the 
 The author approves the positioning and confirms it accurately represents the intended book.
 
 ## Next
-Proceed to [Book architecture](../06-book-architecture/SKILL.md).
+Proceed to the `book-architecture` skill.
