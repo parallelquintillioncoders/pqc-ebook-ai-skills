@@ -11,6 +11,8 @@ description: >-
 Use after forming a reader and topic hypothesis when you need to compare competing books and substitute resources. Do not use public ratings or rankings as proof of sales, quality or demand.
 
 ## Purpose
+
+Use [`templates/competitor-analysis.md`](templates/competitor-analysis.md) when comparing comparable books, substitute resources, reader feedback and defensible differentiation.
 Assess the landscape around a proposed book without pretending that public signals reveal exact sales or guarantee commercial success.
 
 ## Inputs
