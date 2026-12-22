@@ -1,5 +1,5 @@
 ---
-name: 03-reader-and-purpose
+name: reader-and-purpose
 description: >-
   Define a book's primary reader, reader need, purpose, scope, and realistic reader promise. Use when shaping an early book idea before outlining or drafting.
 ---
@@ -16,7 +16,7 @@ Use before outlining or drafting. Revisit it when the manuscript becomes too bro
 
 ## Prerequisites
 
-A rough book idea and the [book brief template](../../../../templates/book-brief/book-brief.md).
+A rough book idea and the [book brief template](templates/book-brief.md).
 
 ## Beginner concepts
 
