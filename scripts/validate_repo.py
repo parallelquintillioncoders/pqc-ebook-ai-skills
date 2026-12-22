@@ -11,7 +11,7 @@ skill_dirs = []
 
 def markdown_links(markdown: str):
     """Yield local Markdown link targets; images are intentionally excluded."""
-    for match in re.finditer(r"(?<!)\[[^\]]+\]\(([^)]+)\)", markdown):
+    for match in re.finditer(r"(?<!!)\[[^\]]+\]\(([^)]+)\)", markdown):
         raw_target = match.group(1).strip()
         # Ignore optional Markdown link titles after an angle-bracket URL.
         if raw_target.startswith("<") and ">" in raw_target:
