@@ -1,6 +1,7 @@
 ---
 name: book-concept-and-architecture
-description: Validate a book-worthy big idea and create a reader-first blueprint, title, subtitle, scope, chapter architecture, middle-book payoffs and realistic writing plan.
+description: >-
+  Validate a book-worthy big idea and create a reader-first blueprint, title, scope and chapter architecture. Use when starting or restructuring a book and deciding its promise, boundaries and whole-manuscript direction; do not use for chapter-level prose drafting or final copy editing.
 ---
 
 # Book Concept and Architecture
