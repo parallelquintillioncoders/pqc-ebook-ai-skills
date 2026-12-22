@@ -16,7 +16,10 @@ Genre, audience, length, premise, central dramatic question, characters, setting
 
 ## Core reference
 
-Before selecting a technique, consult [`references/storytelling-technique-selection-matrix.md`](../references/storytelling-technique-selection-matrix.md). It contains the technique catalogue, phase-by-phase matrix, genre combinations, draft-problem diagnostics, and setup/payoff tracking tools. Use it as a decision aid, not as a requirement to include every technique.
+Use the included [story bible template](templates/story-bible.md) to record the decisions and continuity controls below.
+
+
+Before selecting a technique, consult [`references/storytelling-technique-selection-matrix.md`](references/storytelling-technique-selection-matrix.md). It contains the technique catalogue, phase-by-phase matrix, genre combinations, draft-problem diagnostics, and setup/payoff tracking tools. Use it as a decision aid, not as a requirement to include every technique.
 
 ## Technique-selection workflow
 
