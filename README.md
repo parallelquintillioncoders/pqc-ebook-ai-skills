@@ -1,6 +1,6 @@
 # PQC eBook AI Skills
 
-A structured, beginner-to-expert skill library for creating, editing, designing, producing, publishing, and marketing high-quality eBooks with AI-assisted workflows.
+A growing, beginner-to-expert skill library for planning and writing eBooks with AI-assisted workflows. Editing, design, production, publishing, marketing and automation are planned stages, not yet implemented skill packages.
 
 > **Core principle:** AI accelerates the work; the author remains accountable for originality, accuracy, rights, quality, and the reader's experience.
 
@@ -36,7 +36,7 @@ npx skills list
 
 ## What this repository covers
 
-The complete eBook lifecycle:
+The intended eBook lifecycle (coverage is added progressively):
 
 1. Learn eBook concepts, formats, terminology, and production basics.
 2. Research readers, topics, demand, competing books, and credible sources.
@@ -99,7 +99,7 @@ Follow the numbered stages in order. A beginner should not start by generating c
     └── children's-picture-book/
 ```
 
-Each skill is a self-contained instruction package. Read its `SKILL.md` first. Supporting references, templates, and examples are added only when they make the skill easier to use.
+Each skill is a self-contained instruction package. Read its `SKILL.md` first. Required templates and references are stored inside the skill folder so they travel with the installed skill.
 
 ## How to use a skill
 
@@ -115,12 +115,7 @@ Each skill is a self-contained instruction package. Read its `SKILL.md` first. S
 
 The second stage is now available: [Research and planning](skills/02-research-and-planning/README.md). It includes reader research, competitor analysis, source discovery, evidence management, positioning, book architecture, TOC design, and a writing handoff.
 
-Reusable resources:
-- [Source register](templates/source-register/source-register.md)
-- [Competitor analysis](templates/competitor-analysis/competitor-analysis.md)
-- [Claim register](templates/claim-register/claim-register.md)
-- [Writing handoff](templates/writing-handoff/writing-handoff.md)
-- [Research method](docs/research-method.md)
+Reusable resources are bundled inside the relevant skill folders and linked from their `SKILL.md` files.
 
 ## Writing and storytelling
 
@@ -157,7 +152,7 @@ Start here:
 - Validate the actual exported files on more than one reading environment where practical.
 - Keep a human author/editor responsible for the final work.
 
-See [quality gates](docs/quality-gates.md) and [responsible AI and rights](docs/responsible-ai-and-rights.md).
+See the repository-level [quality gates](docs/quality-gates.md) and [responsible AI and rights](docs/responsible-ai-and-rights.md). Installable skills also include the relevant guidance in their own folders.
 
 ## Scope
 
