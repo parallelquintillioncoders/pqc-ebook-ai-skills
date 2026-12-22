@@ -79,4 +79,4 @@ A reader research report with:
 The author approves the primary reader and decides whether further research is needed. For sensitive audiences or topics, use appropriate ethical and expert review.
 
 ## Next
-Proceed to [Market and competitor analysis](../02-market-and-competitor-analysis/SKILL.md).
+Proceed to the `market-and-competitor-analysis` skill.
