@@ -24,15 +24,6 @@ This roadmap describes intended coverage, not a claim that every skill already e
 
 Supporting templates: source register, competitor analysis, claim register, and writing handoff.
 
-
-
-- Audience and reader research
-- Market and comparable-title analysis
-- Source discovery and evidence logs
-- Book positioning and unique value
-- Table of contents and chapter architecture
-- Research notes and citation management
-
 ## Release 3 — Writing
 
 **Implemented in the repository:**
@@ -47,7 +38,7 @@ Supporting templates: source register, competitor analysis, claim register, and 
 - Educational and workbook content
 - Technical books and tutorials
 
-## Release 4 — Editorial quality
+## Release 4 — Editorial quality (planned)
 
 - Developmental editing
 - Line and copy editing
@@ -56,7 +47,7 @@ Supporting templates: source register, competitor analysis, claim register, and 
 - Repetition, originality, and consistency review
 - Sensitive-topic and expert-review gates
 
-## Release 5 — Art and design
+## Release 5 — Art and design (planned)
 
 - Visual direction and illustration briefs
 - Character and setting consistency
@@ -64,7 +55,7 @@ Supporting templates: source register, competitor analysis, claim register, and 
 - Cover design and typography
 - Interior layout and accessibility
 
-## Release 6 — Production and publication
+## Release 6 — Production and publication (planned)
 
 - EPUB structure and validation
 - Kindle workflow and preview checks
@@ -72,7 +63,7 @@ Supporting templates: source register, competitor analysis, claim register, and 
 - Metadata, ISBN considerations, rights, and permissions
 - Distributor/platform comparison and submission preparation
 
-## Release 7 — Growth and automation
+## Release 7 — Growth and automation (planned)
 
 - Launch planning and ethical marketing
 - Pricing experiments and sales analysis
