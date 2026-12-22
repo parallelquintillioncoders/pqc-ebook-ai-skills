@@ -12,7 +12,7 @@ This stage converts an approved book brief and research handoff into a coherent,
 | 04 — Chapter drafting | Draft purposeful chapters section by section | Complete chapter draft |
 | 05 — Voice and continuity | Maintain voice, facts, character, timeline and terminology | Style guide and continuity report |
 
-Open each skill's SKILL.md for its workflow.
+Open each skill's SKILL.md for its workflow. The story-and-plot skill is supported by a detailed [Storytelling Technique Selection Matrix](references/storytelling-technique-selection-matrix.md), covering when to use structures, viewpoint, plot devices, character arcs, emotional patterns, genre combinations and phase-specific techniques.
 
 ## Recommended sequence
 
